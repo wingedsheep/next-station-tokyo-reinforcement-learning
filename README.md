@@ -1,6 +1,6 @@
 # Next Station: Tokyo RL Agent
 
-A PPO-based reinforcement learning agent for [Next Station: Tokyo](https://boardgamegeek.com/boardgame/372684/next-station-tokyo).
+A PPO-based reinforcement learning agent for [Next Station: Tokyo](https://boardgamegeek.com/boardgame/380165/next-station-tokyo).
 
 ## Installation
 
