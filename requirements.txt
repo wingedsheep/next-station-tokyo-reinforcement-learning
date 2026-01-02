@@ -1,0 +1,7 @@
+# Next Station: Tokyo RL Agent
+# Install: pip install -r requirements.txt
+
+torch>=2.0.0
+torch-geometric>=2.4.0
+numpy>=1.24.0
+matplotlib>=3.7.0
